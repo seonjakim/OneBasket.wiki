@@ -1,3 +1,5 @@
+[Class Diagram 포스팅 읽어보기](https://velog.io/@seonja/UML-Unified-Modeling-Language)
+
 ## 장기 나눔
 
 | 장기 | 나누미 | 관리자 | 바드미 |
